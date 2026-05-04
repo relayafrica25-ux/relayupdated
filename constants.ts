@@ -11,12 +11,12 @@ export const FAQS: FAQItem[] = [
     answer: "Our flat 25% fee covers global payroll administration, local tax compliance, legal employment contracts, IP assignment protection, insurance coverage, FX conversion, and our 100% payment guarantee for both parties."
   },
   {
-    question: "What if the engineer doesn't work out?",
+    question: "What if the talent doesn't work out?",
     answer: "We provide a 30 to 90-day satisfaction guarantee depending on your service tier. If a hire is not a perfect fit within this window, we will provide a replacement at no additional cost and handle the transition logistics."
   },
   {
-    question: "Do engineers pay any fees?",
-    answer: "No. Relay is a zero-fee platform for talent. Engineers keep 100% of their base salary. Our management fee is paid by the employer on top of the engineer's earnings, ensuring full transparency for both sides."
+    question: "Does talent pay any fees?",
+    answer: "No. Relay is a zero-fee platform for talent. Talent keeps 100% of their base salary. Our management fee is paid by the employer on top of the talent's earnings, ensuring full transparency for both sides."
   },
   {
     question: "What roles do you have available?",
@@ -28,7 +28,7 @@ export const FAQS: FAQItem[] = [
   },
   {
     question: "How is this different from Toptal or Andela?",
-    answer: "Full transparency. While traditional agencies hide markups of 40-50%, Relay shows you exactly what your engineer earns. We focus exclusively on the African ecosystem, offering higher quality at 25% vs the industry standard markup."
+    answer: "Full transparency. While traditional agencies hide markups of 40-50%, Relay shows you exactly what your talent earns. We focus exclusively on the African ecosystem, offering higher quality at 25% vs the industry standard markup."
   }
 ];
 
